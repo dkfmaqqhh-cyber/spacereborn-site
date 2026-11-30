@@ -208,9 +208,9 @@
   },
   {
    "no": 9,
-   "status": "todo",
-   "slug": "winter-demolition-tips",
-   "keyword": "겨울철 철거",
+   "status": "done",
+   "slug": "winter-store-demolition-tips",
+   "keyword": "겨울철 상가 철거",
    "category": "철거 상식",
    "cover": "img_25_d53feb2a7a7d.jpg",
    "title_hint": "겨울철 철거 공사, 동파·결로·일정에서 주의할 점",
@@ -229,7 +229,9 @@
    "related_pages": [
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-01",
+   "keyword_note": "원래 키워드 '겨울철 철거'가 넓어 네이버 노출 기준에 맞게 구체화(2026-12-01)"
   },
   {
    "no": 10,
