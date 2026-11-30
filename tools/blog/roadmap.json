@@ -1,5 +1,5 @@
 {
- "_설명": "철거정보 자동 발행 주제 대기열. 예약 작업은 status가 todo이고 season_from <= 오늘 <= season_until(없으면 언제나)인 글 중 no가 가장 작은 1편을 쓴다. 쓰고 나면 status를 done으로, published에 날짜와 slug를 적는다. verify는 공식 출처로 확인해야 하는 사실(확인 못 하면 빼거나 '공고·관할 기관 확인'으로만 안내). 검색량은 아직 네이버 키워드도구로 확인하지 않은 추정 주제이며, 사장님이 키워드도구 자료를 주면 순서를 다시 정한다.",
+ "_설명": "철거정보 자동 발행 주제 대기열. 예약 작업은 status가 todo이고 season_from <= 오늘 <= season_until(없으면 언제나)인 글 중 no가 가장 작은 1편을 쓴다. 쓰고 나면 status를 done으로, published에 날짜와 slug를 적는다. verify는 공식 출처로 확인해야 하는 사실(확인 못 하면 빼거나 '공고·관할 기관 확인'으로만 안내). 검색량은 아직 네이버 키워드도구로 확인하지 않은 추정 주제이며, 사장님이 키워드도구 자료를 주면 순서를 다시 정한다. track: '정보'=오전(일반 정보글), '지역'=오후(지역 글). 각 실행은 자기 track 안에서 no가 가장 작은 todo 1편을 쓴다.",
  "items": [
   {
    "no": 1,
@@ -25,7 +25,8 @@
     "/support/",
     "/demolition/"
    ],
-   "published": "2026-11-11"
+   "published": "2026-11-11",
+   "track": "정보"
   },
   {
    "no": 2,
@@ -50,7 +51,8 @@
     "/demolition/",
     "/support/"
    ],
-   "published": "2026-11-11"
+   "published": "2026-11-11",
+   "track": "정보"
   },
   {
    "no": 3,
@@ -74,7 +76,8 @@
     "/",
     "/demolition/"
    ],
-   "published": "2026-11-11"
+   "published": "2026-11-11",
+   "track": "정보"
   },
   {
    "no": 4,
@@ -99,7 +102,8 @@
    "related_pages": [
     "/support/"
    ],
-   "published": "2026-11-13"
+   "published": "2026-11-13",
+   "track": "정보"
   },
   {
    "no": 5,
@@ -123,7 +127,8 @@
     "/cases/",
     "/support/"
    ],
-   "published": "2026-11-17"
+   "published": "2026-11-17",
+   "track": "정보"
   },
   {
    "no": 6,
@@ -147,7 +152,8 @@
     "/cases/",
     "/demolition/"
    ],
-   "published": "2026-11-20"
+   "published": "2026-11-20",
+   "track": "정보"
   },
   {
    "no": 7,
@@ -172,7 +178,8 @@
     "/",
     "/support/"
    ],
-   "published": "2026-11-24"
+   "published": "2026-11-24",
+   "track": "정보"
   },
   {
    "no": 8,
@@ -196,7 +203,8 @@
     "/demolition/",
     "/area/"
    ],
-   "published": "2026-11-27"
+   "published": "2026-11-27",
+   "track": "정보"
   },
   {
    "no": 9,
@@ -220,7 +228,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 10,
@@ -242,7 +251,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 11,
@@ -266,7 +276,8 @@
    "related_pages": [
     "/demolition/",
     "/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 12,
@@ -290,7 +301,8 @@
    "related_pages": [
     "/demolition/",
     "/interior/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 13,
@@ -312,7 +324,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 14,
@@ -335,7 +348,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 15,
@@ -358,7 +372,8 @@
    "related_pages": [
     "/demolition/",
     "/support/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 16,
@@ -381,7 +396,8 @@
    ],
    "related_pages": [
     "/support/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 17,
@@ -402,7 +418,8 @@
    "related_pages": [
     "/interior/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 18,
@@ -425,7 +442,8 @@
    "related_pages": [
     "/demolition/",
     "/support/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 19,
@@ -446,7 +464,8 @@
    "related_pages": [
     "/cases/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 20,
@@ -469,7 +488,8 @@
    "related_pages": [
     "/cases/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 21,
@@ -492,7 +512,8 @@
    "related_pages": [
     "/cases/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 22,
@@ -516,7 +537,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 23,
@@ -540,7 +562,8 @@
    "related_pages": [
     "/cases/",
     "/support/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 24,
@@ -561,7 +584,8 @@
    "related_pages": [
     "/cases/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 25,
@@ -584,7 +608,8 @@
    "related_pages": [
     "/",
     "/support/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 26,
@@ -606,7 +631,8 @@
    ],
    "related_pages": [
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 27,
@@ -630,7 +656,8 @@
    "related_pages": [
     "/support/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
   },
   {
    "no": 28,
@@ -651,7 +678,336 @@
    "related_pages": [
     "/cases/",
     "/demolition/"
-   ]
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 29,
+   "status": "todo",
+   "track": "지역",
+   "slug": "gangnam-office-restoration",
+   "keyword": "강남구 사무실 원상복구",
+   "category": "사무실 철거",
+   "cover": "service_office_demolition.jpg",
+   "title_hint": "강남구 사무실 원상복구, 오피스 빌딩 퇴거 전에 확인할 것",
+   "questions": [
+    "강남구 오피스 빌딩 원상복구는 무엇부터 하나요?",
+    "공사장 생활폐기물 신고는 어디에 하나요?",
+    "빌딩 작업 시간 규정은?",
+    "퇴거 점검은 누구와 하나요?"
+   ],
+   "verify": [
+    "강남구청 공사장 생활폐기물(5톤 미만) 배출 신고 안내"
+   ],
+   "related_pages": [
+    "/area/seoul/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "서울",
+    "강남구"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 30,
+   "status": "todo",
+   "track": "지역",
+   "slug": "busan-store-closing-demolition",
+   "keyword": "부산 상가 폐업 철거",
+   "category": "폐업 · 지원금",
+   "cover": "service_closing_demolition.jpg",
+   "title_hint": "부산 상가 폐업 철거, 지원 사업과 폐기물 신고 확인할 것",
+   "questions": [
+    "부산에서 폐업할 때 시 지원 사업이 있나요?",
+    "철거 폐기물 신고는 어디에?",
+    "전국 공통 지원금과 함께 받을 수 있나요?"
+   ],
+   "verify": [
+    "부산시·부산경제진흥원 소상공인 폐업(재기) 지원 사업 공고(해당 연도)",
+    "부산 구청 공사장 생활폐기물 신고 안내"
+   ],
+   "related_pages": [
+    "/area/gyeongnam/",
+    "/support/"
+   ],
+   "region_words": [
+    "부산"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 31,
+   "status": "todo",
+   "track": "지역",
+   "slug": "seongnam-store-demolition-waste",
+   "keyword": "성남시 상가 철거 폐기물",
+   "category": "철거 상식",
+   "cover": "img_25_d53feb2a7a7d.jpg",
+   "title_hint": "성남시 상가 철거 폐기물, 신고와 처리 순서",
+   "questions": [
+    "성남시 공사장 폐기물 신고는 어디서 하나요?",
+    "5톤 기준은 무엇인가요?",
+    "대형폐기물은 따로 버리나요?"
+   ],
+   "verify": [
+    "성남시청 공사장 생활폐기물·건설폐기물 배출 신고 안내"
+   ],
+   "related_pages": [
+    "/area/gyeonggi/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "경기",
+    "성남시"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 32,
+   "status": "todo",
+   "track": "지역",
+   "slug": "daegu-restaurant-closing",
+   "keyword": "대구 식당 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_16_a0921bddb546.jpg",
+   "title_hint": "대구 식당 폐업 철거, 영업신고 폐업과 주방 정리 순서",
+   "questions": [
+    "대구에서 식당 폐업 신고는 어디에?",
+    "주방 설비는 언제 철거하나요?",
+    "대구시 폐업 지원 사업이 있나요?"
+   ],
+   "verify": [
+    "대구 구청 식품접객업 폐업신고 안내",
+    "대구시 소상공인 폐업·재기 지원 공고(해당 연도)"
+   ],
+   "related_pages": [
+    "/area/gyeongbuk/",
+    "/support/"
+   ],
+   "region_words": [
+    "대구"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 33,
+   "status": "todo",
+   "track": "지역",
+   "slug": "bupyeong-store-restoration",
+   "keyword": "부평 상가 원상복구",
+   "category": "원상복구",
+   "cover": "img_26_29adb6df02e7.jpg",
+   "title_hint": "부평 상가 원상복구, 퇴거 전 일정과 폐기물 신고",
+   "questions": [
+    "부평구 상가 원상복구는 어디까지?",
+    "부평구 공사장 폐기물 신고는?",
+    "퇴거 일정은 몇 주 전부터?"
+   ],
+   "verify": [
+    "인천 부평구청 공사장 생활폐기물 신고 안내"
+   ],
+   "related_pages": [
+    "/area/incheon/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "인천",
+    "부평구",
+    "부평"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 34,
+   "status": "todo",
+   "track": "지역",
+   "slug": "gwangju-store-closing-support",
+   "keyword": "광주 폐업 점포 철거",
+   "category": "폐업 · 지원금",
+   "cover": "img_24_375eced0b585.jpg",
+   "title_hint": "광주 폐업 점포 철거, 시 지원 사업과 신청 전 확인할 것",
+   "questions": [
+    "광주시 폐업 소상공인 지원이 있나요?",
+    "점포철거비 지원과 중복되나요?",
+    "철거 전에 무엇을 준비하나요?"
+   ],
+   "verify": [
+    "광주광역시·광주신용보증재단 등 소상공인 폐업 지원 공고(해당 연도)"
+   ],
+   "related_pages": [
+    "/area/jeolla/",
+    "/support/"
+   ],
+   "region_words": [
+    "광주"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 35,
+   "status": "todo",
+   "track": "지역",
+   "slug": "dongdaemun-store-demolition",
+   "keyword": "동대문구 상가 철거",
+   "category": "철거 상식",
+   "cover": "img_02_6c6933847304.jpg",
+   "title_hint": "동대문구 상가 철거, 공사 전 구청 신고와 이웃 안내",
+   "questions": [
+    "동대문구 공사장 폐기물 신고는?",
+    "시장·상가 밀집 지역 작업 시 주의할 점?",
+    "소음 민원은 어떻게 줄이나요?"
+   ],
+   "verify": [
+    "동대문구청 공사장 생활폐기물 배출 신고 안내",
+    "소음·진동관리법 생활소음 규제기준(국가법령정보센터) — 필요할 때만"
+   ],
+   "related_pages": [
+    "/area/seoul/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "서울",
+    "동대문구"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 36,
+   "status": "todo",
+   "track": "지역",
+   "slug": "daejeon-office-demolition",
+   "keyword": "대전 사무실 철거",
+   "category": "사무실 철거",
+   "cover": "img_09_e7734376c82b.jpg",
+   "title_hint": "대전 사무실 철거, 이전 전에 폐기물과 일정 확인할 것",
+   "questions": [
+    "대전 구청 공사장 폐기물 신고는?",
+    "사무실 집기는 어떻게 버리나요?",
+    "이전 일정은 어떻게?"
+   ],
+   "verify": [
+    "대전 자치구 공사장 생활폐기물·대형폐기물 배출 안내"
+   ],
+   "related_pages": [
+    "/area/chungcheong/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "대전"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 37,
+   "status": "todo",
+   "track": "지역",
+   "slug": "suwon-cafe-closing",
+   "keyword": "수원 카페 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_07_ec62178d914e.jpg",
+   "title_hint": "수원 카페 폐업 철거, 영업 폐업신고와 원상복구 순서",
+   "questions": [
+    "수원시 휴게음식점 폐업 신고는?",
+    "카페 설비는 언제 철거?",
+    "수원시 폐기물 신고는?"
+   ],
+   "verify": [
+    "수원시 구청 휴게음식점 폐업신고 안내",
+    "수원시 공사장 생활폐기물 신고 안내"
+   ],
+   "related_pages": [
+    "/area/gyeonggi/",
+    "/support/"
+   ],
+   "region_words": [
+    "경기",
+    "수원시",
+    "수원"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 38,
+   "status": "todo",
+   "track": "지역",
+   "slug": "jeju-store-demolition-waste",
+   "keyword": "제주 상가 철거 폐기물",
+   "category": "철거 상식",
+   "cover": "img_25_d53feb2a7a7d.jpg",
+   "title_hint": "제주 상가 철거 폐기물, 섬 지역이라 먼저 확인할 것",
+   "questions": [
+    "제주 공사장 폐기물 신고는 어디에?",
+    "제주시·서귀포시 기준이 다른가요?",
+    "방문견적은 어떻게 받나요?"
+   ],
+   "verify": [
+    "제주특별자치도·제주시·서귀포시 공사장 생활폐기물·건설폐기물 안내"
+   ],
+   "related_pages": [
+    "/area/jeju/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "제주",
+    "제주시",
+    "서귀포시"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 39,
+   "status": "todo",
+   "track": "지역",
+   "slug": "mapo-cafe-demolition",
+   "keyword": "마포구 카페 철거",
+   "category": "업종별 철거",
+   "cover": "img_08_07103554deac.jpg",
+   "title_hint": "마포구 카페 철거, 상가 밀집 골목 작업 전 확인할 것",
+   "questions": [
+    "마포구 공사장 폐기물 신고는?",
+    "골목 차량 정차는?",
+    "원상복구 범위는?"
+   ],
+   "verify": [
+    "마포구청 공사장 생활폐기물 배출 신고 안내"
+   ],
+   "related_pages": [
+    "/area/seoul/",
+    "/demolition/"
+   ],
+   "region_words": [
+    "서울",
+    "마포구"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
+  },
+  {
+   "no": 40,
+   "status": "todo",
+   "track": "지역",
+   "slug": "ulsan-store-closing",
+   "keyword": "울산 매장 폐업 철거",
+   "category": "폐업 · 지원금",
+   "cover": "service_store_demolition.jpg",
+   "title_hint": "울산 매장 폐업 철거, 지원 사업과 철거 순서",
+   "questions": [
+    "울산시 폐업 소상공인 지원이 있나요?",
+    "폐업 신고와 철거 순서는?",
+    "폐기물 신고는?"
+   ],
+   "verify": [
+    "울산광역시 소상공인 폐업·재기 지원 공고(해당 연도)",
+    "울산 구·군 공사장 생활폐기물 안내"
+   ],
+   "related_pages": [
+    "/area/gyeongnam/",
+    "/support/"
+   ],
+   "region_words": [
+    "울산"
+   ],
+   "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지."
   }
  ]
 }

@@ -40,7 +40,7 @@
 
 ### sections 의 html 에 쓸 수 있는 태그
 `<p> <ul> <ol> <li> <strong> <h3> <a href="/..."> <div class="table-wrap"><table><thead><tr><th>…</th></tr></thead><tbody><tr><td>…</td></tr></tbody></table></div> <div class="tip">…</div>`
-- 내부 링크는 실제 있는 주소만: `/`, `/support/`, `/demolition/`, `/cases/`, `/interior/`, `/about/`, `/area/`, `/area/seoul/`, `/area/gyeonggi/`, `/area/incheon/`, `/info/<있는 slug>/`
+- 내부 링크는 실제 있는 주소만: `/`, `/support/`, `/demolition/`, `/cases/`, `/interior/`, `/about/`, `/area/`, `/area/seoul/`, `/area/gyeonggi/`, `/area/incheon/`, `/area/gangwon/`, `/area/chungcheong/`, `/area/jeolla/`, `/area/gyeongbuk/`, `/area/gyeongnam/`, `/area/jeju/`, `/info/<있는 slug>/`
 - script·style·iframe·외부 이미지 금지.
 
 ## 4. 글 파일 형식 — tools/blog/posts/<slug>.json
@@ -87,13 +87,13 @@
 
 ## 5. 발행 절차
 1. `TZ=Asia/Seoul date +%F` 로 오늘 날짜 확인.
-2. `tools/blog/roadmap.json` 에서 status가 todo이고 시기(season_from ~ season_until)에 맞는 글 중 no가 가장 작은 1편을 고른다. 시기가 지난 글(season_until < 오늘)은 status를 "skipped"로 바꾼다.
+2. 오전 실행(한국 시각 12시 전)은 track이 '정보'인 글, 오후 실행(12시 이후)은 track이 '지역'인 글을 쓴다(7절). `tools/blog/roadmap.json` 에서 그 track 안에서 status가 todo이고 시기(season_from ~ season_until)에 맞는 글 중 no가 가장 작은 1편을 고른다. 시기가 지난 글(season_until < 오늘)은 status를 "skipped"로 바꾼다.
 3. 기존 글(tools/blog/posts/*.json) 제목과 겹치지 않는지 확인한다. 기존 글 1~2개를 읽어 형식과 말투를 맞춘다.
 4. 고객이 물을 하위 질문 8~10개를 먼저 정리하고(roadmap 의 questions 참고), 그것으로 소제목과 FAQ를 만든다.
 5. verify 사실을 공식 출처로 확인한다(2절).
-6. `tools/blog/posts/<slug>.json` 작성 → `python3 tools/blog/build.py tools/blog/posts/<slug>.json` 이 "완료"를 출력할 때까지 고친다.
+6. `tools/blog/posts/<slug>.json` 작성 → `python3 tools/blog/build.py tools/blog/posts/<slug>.json` 이 "완료"를 출력하고, `python3 tools/blog/similarity_check.py tools/blog/posts/<slug>.json` 이 "유사도 검사 통과"를 출력할 때까지 고친다. 둘 중 하나라도 실패하면 push 하지 않는다.
 7. Playwright(Chromium: /opt/pw-browsers/chromium 또는 설치된 것)로 `python3 -m http.server` 를 띄워 `/info/<slug>/` 를 휴대폰 폭(390px)과 PC 폭에서 열어 본다: 가로 넘침 없음, 이미지 표시, 스크립트 오류 없음.
-8. roadmap.json 의 해당 글 status를 "done", `"published": "YYYY-MM-DD"` 추가. 대기열 todo가 3개 이하로 남으면 겹치지 않는 새 주제 5개를 같은 형식으로 추가한다.
+8. roadmap.json 의 해당 글 status를 "done", `"published": "YYYY-MM-DD"` 추가. 그 track의 todo가 3개 이하로 남으면 겹치지 않는 새 주제를 같은 형식으로 추가한다('정보' 5개, '지역' 6개 — 지역 주제는 7절 기준).
 9. 변경 파일만 커밋해 main 에 push 한다(이 저장소는 main = 실제 사이트, GitHub Pages).
 10. 1~3분 뒤 GitHub Actions(pages build) 성공을 확인한다.
 
@@ -102,3 +102,14 @@
 - 확인한 출처, 확인 못 해 뺀 내용
 - 마지막 줄: "네이버 서치어드바이저 '웹 페이지 수집'과 구글 서치콘솔 'URL 검사 → 색인 생성 요청'에 이 주소를 넣어 주세요."
 - 실패하면 어느 단계에서 왜 멈췄는지, push 했는지 여부.
+
+## 7. 지역 글 (오후 실행, track '지역') — 2026-11-30 사장님 요청
+목적: 지역 이름이 들어간 검색어(예: '강남구 사무실 원상복구', '부산 상가 폐업 철거')로 들어오는 분께 그 지역에 맞는 답을 주는 것.
+구글은 지역 이름만 바꾼 비슷한 페이지(doorway), 노리는 도시·지역 이름을 나열하는 것(keyword stuffing)을 스팸 정책으로 금지한다(Google 검색 센터 '스팸 정책'). 그래서 아래를 지킨다.
+- **지역 고유 사실 1개 이상 필수**: 그 시·구·군청(또는 광역 지자체, 지역 공공기관) 공식 페이지에서 확인한 그 지역만의 내용(공사장 생활폐기물 신고 방법·창구, 대형폐기물 배출 방법, 그 지자체의 소상공인 폐업·재기 지원 사업, 식품접객업 폐업신고 창구 등)을 본문에 넣고 refs 에 적는다. 하나도 확인 못 하면 그 글은 쓰지 말고(status는 todo 그대로) 다음 지역 글로 넘어가 보고에 적는다.
+- **지역 이름만 바꾼 글 금지**: 쓰기 전에 기존 지역 글 2~3편과 같은 업종·주제 글을 읽고 소제목 구성, 도입, 표 종류, FAQ 질문을 다르게 잡는다. 다른 글의 문장·표·FAQ를 지역 이름만 바꿔 재사용하지 않는다. `similarity_check.py` 통과 필수.
+- **지역 이름은 자연스럽게만**: 제목·description·첫 문단·소제목 1~2개에 자연스럽게 넣는다. 지역 이름이나 동 이름을 나열하는 문장·목록을 만들지 않는다.
+- **지역 페이지와 검색어 나누기**: '<지역> 철거업체'는 /area/ 지역 페이지의 검색어이므로 지역 글의 주 키워드로 쓰지 않는다. 지역 글은 '<지역> + 대상/업종 + 상황'(2~4단어)으로 정하고, 끝에서 그 지역 페이지(/area/…/)로 링크한다.
+- **수도권 + 전국 섞기**: 서울 구, 경기·인천 시·구를 주로 쓰고, 2~3편에 1편은 전국 광역(부산·대구·광주·대전·울산·제주 등)을 넣는다. 같은 지역이 연달아 나오지 않게 한다. 광고는 수도권만 하지만 출장·방문견적은 전국 가능(CLAUDE.md)이라고만 쓰고, 그 지역 실적·사례는 지어내지 않는다.
+- 새 지역 주제를 추가할 때는 roadmap 에 `track: "지역"`, `region_words`(그 글에 쓰는 지역 이름들), `verify`(확인할 지자체 공식 안내)를 적는다.
+- 참고: Spam policies for Google web search — https://developers.google.com/search/docs/essentials/spam-policies
