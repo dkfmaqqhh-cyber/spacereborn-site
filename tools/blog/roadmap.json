@@ -314,7 +314,7 @@
   },
   {
    "no": 13,
-   "status": "todo",
+   "status": "done",
    "slug": "demolition-noise-complaints",
    "keyword": "철거 소음 민원",
    "category": "철거 상식",
@@ -333,7 +333,9 @@
    "related_pages": [
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-07",
+   "keyword_note": "원래 키워드 '철거 소음 민원'을 네이버 노출 기준에 맞게 '상가 철거 소음 민원'으로 구체화(2026-12-07). 공사장 생활소음 규제기준(시간대별 dB) / 특정공사 사전신고 / 민원 시 조치 각도."
   },
   {
    "no": 14,
