@@ -339,7 +339,7 @@
   },
   {
    "no": 14,
-   "status": "todo",
+   "status": "done",
    "slug": "restoration-dispute-checklist",
    "keyword": "원상복구 분쟁",
    "category": "원상복구",
@@ -359,7 +359,9 @@
    "related_pages": [
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-08",
+   "keyword_note": "원래 키워드 '원상복구 분쟁'을 네이버 노출 기준에 맞게 '원상복구 보증금 분쟁'으로 구체화(2026-12-08). 범위 기준은 store-restoration-scope에 맡기고, 보증금 공제 요구 대응·분쟁조정·임차권등기명령 각도."
   },
   {
    "no": 15,
