@@ -365,9 +365,11 @@
   },
   {
    "no": 15,
-   "status": "todo",
+   "status": "done",
+   "published": "2026-12-09",
+   "keyword_note": "원래 키워드 '시설 인수'가 너무 넓어 네이버 노출 기준에 맞게 '다음 임차인 시설 인수'로 구체화(2026-12-09). 나가는 임차인 쪽에서 철거 대신 시설을 넘길 때 임대인 동의·목록·무산 대비 각도. 입주 쪽 기준은 store-restoration-scope, 공제 다툼은 restoration-dispute-checklist로 링크.",
    "slug": "facility-handover-vs-demolition",
-   "keyword": "시설 인수",
+   "keyword": "다음 임차인 시설 인수",
    "category": "원상복구",
    "cover": "img_06_69e11a3e72fb.jpg",
    "title_hint": "다음 임차인에게 시설 인수 vs 철거, 무엇이 나을까",
