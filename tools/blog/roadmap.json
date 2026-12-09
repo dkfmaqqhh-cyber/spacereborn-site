@@ -391,7 +391,7 @@
   },
   {
    "no": 16,
-   "status": "todo",
+   "status": "done",
    "slug": "store-sign-removal",
    "keyword": "간판 철거",
    "category": "철거 상식",
@@ -411,6 +411,7 @@
    "related_pages": [
     "/support/"
    ],
+   "published": "2026-12-10",
    "track": "정보"
   },
   {
