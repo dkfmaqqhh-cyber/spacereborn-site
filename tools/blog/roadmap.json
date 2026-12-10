@@ -416,7 +416,7 @@
   },
   {
    "no": 17,
-   "status": "todo",
+   "status": "done",
    "slug": "before-interior-demolition-checklist",
    "keyword": "인테리어 철거",
    "category": "주거 철거",
@@ -434,7 +434,9 @@
     "/interior/",
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-11",
+   "keyword_note": "주 키워드를 '인테리어 철거'에서 더 구체적인 '인테리어 전 철거 범위'로 바꿔 발행"
   },
   {
    "no": 18,
