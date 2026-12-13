@@ -440,7 +440,7 @@
   },
   {
    "no": 18,
-   "status": "todo",
+   "status": "done",
    "slug": "partial-vs-full-demolition",
    "keyword": "부분 철거",
    "category": "비용 · 견적",
@@ -460,7 +460,9 @@
     "/demolition/",
     "/support/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-14",
+   "keyword_note": "주 키워드를 '부분 철거'에서 더 구체적인 '상가 부분 철거'로 바꿔 발행"
   },
   {
    "no": 19,
