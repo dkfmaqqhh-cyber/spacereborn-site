@@ -466,9 +466,9 @@
   },
   {
    "no": 19,
-   "status": "todo",
+   "status": "done",
    "slug": "hair-salon-demolition",
-   "keyword": "미용실 철거",
+   "keyword": "미용실 폐업 철거",
    "category": "업종별 철거",
    "cover": "service_store_demolition.jpg",
    "title_hint": "미용실 철거, 샴푸대 배관과 전기 설비 정리 순서",
@@ -484,6 +484,7 @@
     "/cases/",
     "/demolition/"
    ],
+   "published": "2026-12-15",
    "track": "정보"
   },
   {
