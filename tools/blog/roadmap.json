@@ -489,9 +489,9 @@
   },
   {
    "no": 20,
-   "status": "todo",
+   "status": "done",
    "slug": "academy-demolition",
-   "keyword": "학원 철거",
+   "keyword": "학원 철거 원상복구",
    "category": "업종별 철거",
    "cover": "img_10_ab277e150c9d.jpg",
    "title_hint": "학원 철거와 원상복구, 칸막이 교실 정리 순서",
@@ -509,7 +509,8 @@
     "/cases/",
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-16"
   },
   {
    "no": 21,
