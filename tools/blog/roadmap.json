@@ -514,9 +514,9 @@
   },
   {
    "no": 21,
-   "status": "todo",
+   "status": "done",
    "slug": "gym-demolition",
-   "keyword": "헬스장 철거",
+   "keyword": "헬스장 폐업 철거",
    "category": "업종별 철거",
    "cover": "img_02_6c6933847304.jpg",
    "title_hint": "헬스장 철거, 운동기구와 바닥 매트 정리 순서",
@@ -534,7 +534,8 @@
     "/cases/",
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-17"
   },
   {
    "no": 22,
