@@ -539,7 +539,7 @@
   },
   {
    "no": 22,
-   "status": "todo",
+   "status": "done",
    "slug": "clinic-closing-demolition",
    "keyword": "병원 폐업 철거",
    "category": "업종별 철거",
@@ -560,7 +560,8 @@
    "related_pages": [
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-18"
   },
   {
    "no": 23,
