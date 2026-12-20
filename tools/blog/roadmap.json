@@ -565,7 +565,7 @@
   },
   {
    "no": 23,
-   "status": "todo",
+   "status": "done",
    "slug": "franchise-store-closing",
    "keyword": "프랜차이즈 폐점 철거",
    "category": "업종별 철거",
@@ -586,7 +586,8 @@
     "/cases/",
     "/support/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-21"
   },
   {
    "no": 24,
