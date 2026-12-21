@@ -591,7 +591,7 @@
   },
   {
    "no": 24,
-   "status": "todo",
+   "status": "done",
    "slug": "convenience-store-closing",
    "keyword": "편의점 폐점 철거",
    "category": "업종별 철거",
@@ -609,7 +609,8 @@
     "/cases/",
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-22"
   },
   {
    "no": 25,
