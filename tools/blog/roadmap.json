@@ -614,9 +614,9 @@
   },
   {
    "no": 25,
-   "status": "todo",
+   "status": "done",
    "slug": "demolition-quote-checklist",
-   "keyword": "철거 견적서",
+   "keyword": "철거 견적서 항목",
    "category": "비용 · 견적",
    "cover": "about_inner_new.jpg",
    "title_hint": "철거 견적서 볼 때 확인할 항목 체크리스트",
@@ -634,7 +634,8 @@
     "/",
     "/support/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-23"
   },
   {
    "no": 26,
@@ -1403,6 +1404,133 @@
     "김포시"
    ],
    "note": "지역 고유 사실(위 verify)을 공식 출처로 1개 이상 확인해야 씀. 못 하면 다음 지역 글로 넘기고 status는 todo 유지. / 미용실 철거 일반 글(hair-salon-demolition)을 링크하고 지역 신고·배출 위주."
+  },
+  {
+   "no": 54,
+   "status": "todo",
+   "slug": "karaoke-closing-demolition",
+   "keyword": "노래방 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_02_6c6933847304.jpg",
+   "title_hint": "노래방 폐업 철거, 방음벽·룸 칸막이 정리 순서",
+   "questions": [
+    "노래방 철거는 무엇이 다른가요?",
+    "방음벽·흡음재는 어떻게 버리나요?",
+    "룸 칸막이와 전기 배선은?",
+    "노래반주기·음향기기는?",
+    "원상복구 범위는?",
+    "폐업 신고는 어디에?"
+   ],
+   "verify": [
+    "노래연습장업 폐업신고 창구(관할 시·군·구, 음악산업진흥에 관한 법률)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 55,
+   "status": "todo",
+   "slug": "pc-cafe-closing-demolition",
+   "keyword": "PC방 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_25_d53feb2a7a7d.jpg",
+   "title_hint": "PC방 폐업 철거, 좌석·전기 배선·냉난방 정리 순서",
+   "questions": [
+    "PC방 철거는 어떤 순서로?",
+    "좌석·칸막이는?",
+    "바닥 전기 배선은?",
+    "컴퓨터·모니터는 어떻게 처리하나요?",
+    "원상복구 범위는?",
+    "폐업 신고는?"
+   ],
+   "verify": [
+    "인터넷컴퓨터게임시설제공업 폐업신고(관할 시·군·구)",
+    "폐전자제품 배출 방법(환경부·지자체)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 56,
+   "status": "todo",
+   "slug": "gas-electric-before-demolition",
+   "keyword": "철거 전 가스 전기 정리",
+   "category": "철거 상식",
+   "cover": "about_inner_new.jpg",
+   "title_hint": "철거 전 가스·전기 정리, 해지와 차단은 언제 할까",
+   "questions": [
+    "철거 전에 가스는 언제 막나요?",
+    "도시가스 해지는 어디에 하나요?",
+    "전기는 끊어도 되나요?",
+    "수도는?",
+    "원상복구 때 다시 필요한가요?",
+    "체크리스트"
+   ],
+   "verify": [
+    "도시가스 사용 해지 절차(지역 도시가스사·한국가스안전공사 안내)",
+    "한전 전기사용 해지·명의 변경(한국전력공사)"
+   ],
+   "related_pages": [
+    "/demolition/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 57,
+   "status": "todo",
+   "slug": "bakery-closing-demolition",
+   "keyword": "베이커리 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_16_a0921bddb546.jpg",
+   "title_hint": "베이커리 폐업 철거, 오븐·제빵 설비와 배기 정리 순서",
+   "questions": [
+    "빵집 철거는 무엇이 다른가요?",
+    "오븐·발효기는?",
+    "배기 후드·덕트는?",
+    "진열 쇼케이스는?",
+    "영업 폐업신고는?",
+    "원상복구 범위는?"
+   ],
+   "verify": [
+    "식품제조가공업·즉석판매제조가공업 폐업신고 창구(관할 시·군·구, 식품위생법)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 58,
+   "status": "todo",
+   "slug": "pharmacy-closing-demolition",
+   "keyword": "약국 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_17_e31e33e87381.jpg",
+   "title_hint": "약국 폐업 철거, 조제실·진열장 정리 전 확인할 것",
+   "questions": [
+    "약국 폐업은 어디에 신고하나요?",
+    "남은 의약품은 어떻게 하나요?",
+    "조제실 칸막이는?",
+    "진열장·카운터는?",
+    "원상복구 범위는?",
+    "철거 순서는?"
+   ],
+   "verify": [
+    "약국 폐업신고(관할 보건소, 약사법)",
+    "폐업 약국 의약품 처리 안내(공식 출처 확인 시만)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
   }
  ]
 }
