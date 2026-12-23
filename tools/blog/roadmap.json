@@ -639,9 +639,9 @@
   },
   {
    "no": 26,
-   "status": "todo",
+   "status": "done",
    "slug": "lease-end-restoration-schedule",
-   "keyword": "임대차 만료 원상복구",
+   "keyword": "상가 계약 만료 원상복구",
    "category": "원상복구",
    "cover": "img_08_07103554deac.jpg",
    "title_hint": "임대차 만료 전 원상복구 일정, 몇 주 전부터 준비할까",
@@ -658,7 +658,8 @@
    "related_pages": [
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-24"
   },
   {
    "no": 27,
