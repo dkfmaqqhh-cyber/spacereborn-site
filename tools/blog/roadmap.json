@@ -663,7 +663,7 @@
   },
   {
    "no": 27,
-   "status": "todo",
+   "status": "done",
    "slug": "used-equipment-before-demolition",
    "keyword": "폐업 집기 처분",
    "category": "폐업 · 지원금",
@@ -684,7 +684,8 @@
     "/support/",
     "/demolition/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-25"
   },
   {
    "no": 28,
