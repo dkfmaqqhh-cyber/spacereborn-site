@@ -689,7 +689,8 @@
   },
   {
    "no": 28,
-   "status": "todo",
+   "status": "done",
+   "published": "2026-12-28",
    "slug": "clothing-store-demolition",
    "keyword": "옷가게 철거",
    "category": "업종별 철거",
