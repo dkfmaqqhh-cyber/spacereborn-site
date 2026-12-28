@@ -1413,7 +1413,8 @@
   },
   {
    "no": 54,
-   "status": "todo",
+   "status": "done",
+   "published": "2026-12-29",
    "slug": "karaoke-closing-demolition",
    "keyword": "노래방 폐업 철거",
    "category": "업종별 철거",
