@@ -1440,7 +1440,7 @@
   },
   {
    "no": 55,
-   "status": "todo",
+   "status": "done",
    "slug": "pc-cafe-closing-demolition",
    "keyword": "PC방 폐업 철거",
    "category": "업종별 철거",
@@ -1462,7 +1462,8 @@
     "/demolition/",
     "/support/"
    ],
-   "track": "정보"
+   "track": "정보",
+   "published": "2026-12-30"
   },
   {
    "no": 56,
@@ -1567,6 +1568,133 @@
    ],
    "note": "2026-12-24 오후: 대기 중인 지역 글 8편 모두 공식 안내 확인 실패로, 공식 페이지가 열리는 경주시로 새 주제 추가 후 발행. 지역 사실=경주시 자원순환과 '대형폐기물 배출' 페이지(공사장폐기물 5톤 미만 정의·4단계 절차, 대형폐기물 처리방법). 신고 서류·소요 기간·수수료 금액·영업용 집기 수거 여부는 확인 못 해 '읍면동·경주시 확인'으로 안내.",
    "published": "2026-12-24"
+  },
+  {
+   "no": 60,
+   "status": "todo",
+   "slug": "laundry-closing-demolition",
+   "keyword": "세탁소 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_18_4b024390f95c.jpg",
+   "title_hint": "세탁소 폐업 철거, 세탁 설비와 용제 정리 전 확인할 것",
+   "questions": [
+    "세탁소 폐업신고는 어디에?",
+    "드라이클리닝 용제는 어떻게?",
+    "세탁기·건조기·프레스는?",
+    "배관·배기는?",
+    "원상복구 범위는?",
+    "철거 순서는?"
+   ],
+   "verify": [
+    "세탁업 폐업신고(공중위생관리법, 관할 시·군·구)",
+    "세탁 용제·폐유기용제 처리 안내(환경부·지자체, 확인 시만)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 61,
+   "status": "todo",
+   "slug": "study-cafe-closing-demolition",
+   "keyword": "스터디카페 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_02_6c6933847304.jpg",
+   "title_hint": "스터디카페 폐업 철거, 좌석 칸막이와 출입 장비 정리 순서",
+   "questions": [
+    "스터디카페 폐업은 어디에 신고?",
+    "1인 좌석 칸막이는?",
+    "키오스크·출입 장비는?",
+    "조명·콘센트 배선은?",
+    "원상복구 범위는?",
+    "남은 이용권은?"
+   ],
+   "verify": [
+    "사업자 폐업신고(국세청·홈택스)",
+    "스터디카페 업종 신고 여부(관할 시·군·구, 확인 시만)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 62,
+   "status": "todo",
+   "slug": "nail-shop-closing-demolition",
+   "keyword": "네일샵 폐업 철거",
+   "category": "업종별 철거",
+   "cover": "img_17_e31e33e87381.jpg",
+   "title_hint": "네일샵 폐업 철거, 시술 테이블·환기 설비 정리 순서",
+   "questions": [
+    "네일샵 폐업신고는?",
+    "시술 테이블·의자는?",
+    "집진기·환기 설비는?",
+    "남은 젤·리무버는 어떻게 버리나요?",
+    "원상복구 범위는?",
+    "철거 순서는?"
+   ],
+   "verify": [
+    "미용업(네일미용업) 폐업신고(공중위생관리법, 관할 시·군·구)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/support/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 63,
+   "status": "todo",
+   "slug": "store-ceiling-restoration",
+   "keyword": "상가 천장 원상복구",
+   "category": "원상복구",
+   "cover": "img_26_29adb6df02e7.jpg",
+   "title_hint": "상가 천장 원상복구, 노출 천장과 텍스 어디까지 되돌릴까",
+   "questions": [
+    "노출 천장으로 바꿨으면 다시 막아야 하나요?",
+    "천장 텍스는?",
+    "조명·배선은?",
+    "스프링클러·감지기는?",
+    "석면 텍스는?",
+    "사진 기록은?"
+   ],
+   "verify": [
+    "석면 함유 천장재 해체·제거 기준(석면안전관리법, 환경부·고용노동부)"
+   ],
+   "related_pages": [
+    "/demolition/",
+    "/interior/"
+   ],
+   "track": "정보"
+  },
+  {
+   "no": 64,
+   "status": "todo",
+   "slug": "store-demolition-support-documents",
+   "keyword": "점포철거비 지원 서류",
+   "category": "폐업 · 지원금",
+   "cover": "img_24_375eced0b585.jpg",
+   "title_hint": "점포철거비 지원 서류, 견적서·사진·세금계산서 준비 순서",
+   "questions": [
+    "어떤 서류가 필요한가요?",
+    "견적서는 어떻게?",
+    "철거 전후 사진은?",
+    "세금계산서는?",
+    "폐업신고 시점은?",
+    "신청은 어디서?"
+   ],
+   "verify": [
+    "희망리턴패키지 원상복구(점포철거) 지원 공고와 제출 서류(소상공인시장진흥공단·소상공인24, 신청 시점 공고)"
+   ],
+   "related_pages": [
+    "/support/",
+    "/demolition/"
+   ],
+   "track": "정보"
   }
  ]
 }
