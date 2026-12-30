@@ -1468,9 +1468,10 @@
   },
   {
    "no": 56,
-   "status": "todo",
+   "status": "done",
+   "published": "2026-12-31",
    "slug": "gas-electric-before-demolition",
-   "keyword": "철거 전 가스 전기 정리",
+   "keyword": "폐업 가스 전기 해지",
    "category": "철거 상식",
    "cover": "about_inner_new.jpg",
    "title_hint": "철거 전 가스·전기 정리, 해지와 차단은 언제 할까",
