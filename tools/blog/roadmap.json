@@ -1494,7 +1494,8 @@
   },
   {
    "no": 57,
-   "status": "todo",
+   "status": "done",
+   "published": "2027-01-01",
    "slug": "bakery-closing-demolition",
    "keyword": "베이커리 폐업 철거",
    "category": "업종별 철거",
